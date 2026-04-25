@@ -3,11 +3,11 @@ from fastapi import FastAPI
 app = FastAPI()
 
 @app.get("/")
-def index():
-    return {"data": {"name": "Ahmad"}}
+def home():
+    return {"message": "Hello, World!"}
 
+# @app.get("/contact")
+# def contact():
+#     return {"message": "Contact us at example@email.com"}
 
-@app.get("/about")
-def about():
-    return {"about": "This is a simple FastAPI application."}
 
